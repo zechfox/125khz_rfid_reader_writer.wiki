@@ -1,4 +1,3 @@
-# Welcome to the 125khz_rfid_reader_writer wiki!
 # BOM
 Components | Amount | Note
 --------- | ------- | ----
@@ -23,6 +22,9 @@ Coil | 1 | Coil Diameter 40mm, Coil Thickness 5mm, Wire Diameter 0.2mm, Turn 47
 4n7 | 1 |
 12n | 1 |
 
+# Reference
+[125kHz_RFID_reader](http://www.serasidis.gr/circuits/RFID_reader/125kHz_RFID_reader.htm)
+[RFID DETECTOR](http://www.instructables.com/id/RFID-Reader-Detector-Easy-to-Build/)
 
 
 
