@@ -1,7 +1,7 @@
 # Welcome to the 125khz_rfid_reader_writer wiki!
 # BOM
-Component | Amount
--
+Components | Amount
+--------- | -----
 BS170 | 1
 LM358 | 1
 78L05 | 1
