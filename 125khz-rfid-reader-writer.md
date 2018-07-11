@@ -24,6 +24,7 @@ Coil | 1 | Coil Diameter 40mm, Coil Thickness 5mm, Wire Diameter 0.2mm, Turn 47
 
 # Reference
 [125kHz_RFID_reader](http://www.serasidis.gr/circuits/RFID_reader/125kHz_RFID_reader.htm)
+
 [RFID DETECTOR](http://www.instructables.com/id/RFID-Reader-Detector-Easy-to-Build/)
 
 
